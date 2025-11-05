@@ -1,5 +1,13 @@
 const profile = () => {
-  return <div>Profile Page</div>;
+  return (
+    <div
+      style={{
+        color: "red",
+      }}
+    >
+      Profile Page
+    </div>
+  );
 };
 
 export default profile;

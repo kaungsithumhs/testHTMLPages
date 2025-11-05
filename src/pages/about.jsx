@@ -1,5 +1,13 @@
 const about = () => {
-  return <div>About Page</div>;
+  return (
+    <div
+      style={{
+        color: "red",
+      }}
+    >
+      About Page
+    </div>
+  );
 };
 
 export default about;
